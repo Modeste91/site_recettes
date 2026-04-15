@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Recette au chocolat</title>
+        <link rel="stylesheet" href="recette.css">
+    </head>
+
+    <body>  
+    
+        <div class="contenu">
+            <div class="centre categorie">
+                <p class="categorie">Recette</p>
+            </div>
+
+            <h1>Gâteau au chocolat</h1>
+
+            <div class="separateur"></div>
+
+            <div class="centre">
+                <p class="description">
+                    "Cette recette du gâteau chocolat est grand classique. Elle fera plasir au plus gourmands."
+                </p>
+            </div>
+
+            <div class="info">
+                <!--
+                    id=999 : permet de forcer le chargement de l'image dans le cache. 
+                    Cela permet de raccourcir le temps de chargement de la page
+                    https://jonathanroux.com/gateau.jpg?id=999
+                -->
+                <img class="centre info" src="gateau.jpg" alt="Image de chocolat" style="display: block;">
+
+                <table class="info"> 
+                    <tr>
+                        <th>Difficulté</th>
+                        <th>Prépartion</th>
+                        <th>Cuisson</th>
+                        <th>Temps total</th>
+                    </tr>
+                    <tr>
+                        <td>Facile</td>
+                        <td>10 min</td>
+                        <td>25 min</td>
+                        <td>35 min</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div>
+                <div class="colonne1 colonne">
+                    <h2>Ingredients</h2>
+                    <div class="ingredients">
+                        <p>Chocolat noir : 200g</p>
+                        <P>Sucre : 150g</p>
+                        <p>Beurre : 200g</p>
+                        <P>Oeufs : 4</p>
+                        <p>Farine : 80g</p>
+                    </div>
+                </div>
+                <div class="colonne2 colonne">
+                    <h2>Prépartion</h2>
+                    <table class="preparation">
+                        <tr>
+                            <td><p class="numero">1</p></td><td class="preparation_etape">Faire fondre le chocolat avec le beurre</td>
+                        </tr>
+                        <tr>
+                            <td><p class="numero">2</p></td><td class="preparation_etape">Mélanger le sucre, les oeufs et la farine</td>
+                        </tr>
+                        <tr>
+                            <td><p class="numero">3</p></td><td class="preparation_etape">Mélanger le tout pour faire une pate</td>
+                        </tr>
+                        <tr>
+                            <td><p class="numero">4</p></td><td class="preparation_etape">Mettre au four</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
